@@ -1,0 +1,33 @@
+# 密钥 & 私密配置
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python 缓存 & 虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# 运行时数据（真实招聘资料、用户上传）
+data/*.db*
+data/*.sqlite*
+uploads/
+
+# 日志
+*.log
+
+# IDE / OS 杂项
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python 打包产物
+*.egg-info/
+dist/
+build/
+.pytest_cache/
